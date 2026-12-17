@@ -94,8 +94,8 @@ export const Hero: React.FC = () => {
       >
         <video
           ref={videoRef}
-          src="/hero-avatar.mp4?v=12"
-          poster="/hero-scene.jpg?v=4"
+          src="/hero-avatar.mp4?v=13"
+          poster="/hero-scene.jpg?v=5"
           autoPlay
           loop
           playsInline
