@@ -28,7 +28,7 @@ export const About: React.FC = () => {
               className="relative w-[255px] sm:w-[290px] aspect-[3/4] rounded-[20px] border-[10px] border-[#0F172A] bg-[#C80B15] shadow-[0_28px_60px_rgba(40,0,0,0.48)] overflow-hidden"
             >
               <img
-                src="/about-portrait.jpg?v=2"
+                src="/about-portrait.jpg?v=3"
                 alt={PROFILE.fullName}
                 className="w-full h-full object-cover object-top"
               />
