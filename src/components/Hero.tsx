@@ -94,13 +94,13 @@ export const Hero: React.FC = () => {
       >
         <video
           ref={videoRef}
-          src="/hero-avatar.mp4?v=10"
-          poster="/hero-scene.jpg?v=3"
+          src="/hero-avatar.mp4?v=11"
+          poster="/hero-scene.jpg?v=4"
           autoPlay
           loop
           playsInline
           muted={isMuted}
-          className="w-full h-full object-cover object-[72%_bottom] md:object-[68%_bottom] lg:object-right-bottom select-none"
+          className="w-full h-full object-cover object-[70%_top] md:object-[66%_top] lg:object-right-top select-none"
         />
         {/* Subtle scrim only on narrow viewports so white copy stays high-contrast */}
         <div
